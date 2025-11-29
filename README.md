@@ -13,7 +13,7 @@ I am a student of **Chemical Engineering** with an interest in technology, codin
 - Chemical Engineering Fundamentals
 - Microsoft Office
 
-### 📂 Projects (optional)
+### 📂 Projects 
 - Currently learning Git & GitHub basics
 - Working on basics of Python 
 - Will add projects soon…

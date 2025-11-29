@@ -1,16 +1,23 @@
-## Hi there 👋
+## 👋 Hi, I'm Mohazma!
+            💡 Chemical Engineering Student | 🧪 computer vision Learner | 💻 Exploring Python, Git & AI
 
-<!--
-**Mohazma13/Mohazma13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+            
+### 👤 About Me
+I am a student of **Chemical Engineering** with an interest in technology, coding, and learning new skills. I enjoy exploring software tools, automations, and engineering-related projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- Python (Basic)
+- Computer vision
+- Problem Solving
+- Chemical Engineering Fundamentals
+- Microsoft Office
+
+### 📂 Projects (optional)
+- Currently learning Git & GitHub basics
+- Working on basics of Python 
+- Will add projects soon…
+
+## 📫 Contact
+- Email: mohazma1113@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/mohazma
